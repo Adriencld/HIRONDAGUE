@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>PJ vers OneDrive</title>
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<script src="msal-browser.min.js"></script>
+<script src="taskpane.js"></script>
+<style>
+ body{font-family:"Segoe UI",sans-serif;font-size:13px;margin:12px;color:#222}
+ h1{font-size:15px;margin:0 0 8px}
+ #etat{margin:8px 0;white-space:pre-line}
+ li.ok{color:#107c10} li.ko{color:#a4262c} li.deja{color:#8a6d00}
+ button{padding:6px 12px;font-size:13px;display:none}
+</style>
+</head>
+<body>
+<h1>Pièces jointes vers OneDrive</h1>
+<div id="etat">Enregistrement en cours…</div>
+<ul id="liste"></ul>
+<button id="btn">Se connecter et enregistrer</button>
+</body>
+</html>
